@@ -1,0 +1,18 @@
+<!-- <p>dashboard works!</p> -->
+
+<div class="col m-5">
+   <input type="text" placeholder="search ToDo..." [(ngModel)]="searchText">
+</div>
+@for (item of filteredTodos; track $index) {
+<div class="m-3">
+    <div class="">
+        <h3 class="text-info">Title:{{item.title}}</h3>
+        @if(item.completed==true){
+        <p class="text-success">Status:{{item.completed}}</p>
+        }
+        @else{
+            <p class="text-warning">Status:{{item.completed}}</p>
+        }
+    </div>
+</div>
+}
